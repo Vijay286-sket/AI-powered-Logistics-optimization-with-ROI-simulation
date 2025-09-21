@@ -1,0 +1,417 @@
+{
+  "project_info": {
+    "name": "YOLOv8 Logistics Optimization Demo Data",
+    "version": "1.0.0",
+    "description": "Sample detection data and ROI calculations for demonstration purposes",
+    "generated": "2025-01-21T12:00:00Z",
+    "author": "Logistics AI Team"
+  },
+  
+  "sample_detection_results": {
+    "session_1": {
+      "timestamp": "2025-01-21T10:30:00Z",
+      "source": "warehouse_camera_01",
+      "duration_minutes": 30,
+      "total_frames": 1800,
+      "detections": {
+        "trucks": {
+          "normal_truck": 15,
+          "overloaded_truck": 3,
+          "confidence_avg": 0.94,
+          "locations": [
+            {"frame": 245, "bbox": [120, 80, 340, 220], "confidence": 0.96},
+            {"frame": 678, "bbox": [200, 100, 420, 240], "confidence": 0.92},
+            {"frame": 1234, "bbox": [90, 70, 310, 210], "confidence": 0.98}
+          ]
+        },
+        "packages": {
+          "intact_package": 42,
+          "damaged_package": 8,
+          "wet_package": 2,
+          "crushed_package": 1,
+          "confidence_avg": 0.89,
+          "locations": [
+            {"frame": 156, "bbox": [300, 150, 350, 200], "confidence": 0.91},
+            {"frame": 589, "bbox": [180, 120, 220, 160], "confidence": 0.87},
+            {"frame": 987, "bbox": [250, 180, 290, 220], "confidence": 0.93}
+          ]
+        },
+        "seatbelt": {
+          "seatbelt_on": 18,
+          "no_seatbelt": 2,
+          "confidence_avg": 0.91,
+          "locations": [
+            {"frame": 445, "bbox": [400, 50, 450, 100], "confidence": 0.89},
+            {"frame": 1123, "bbox": [380, 60, 430, 110], "confidence": 0.94}
+          ]
+        }
+      },
+      "performance_metrics": {
+        "processing_fps": 25.3,
+        "detection_latency_ms": 45,
+        "memory_usage_mb": 2840,
+        "gpu_utilization_percent": 78
+      }
+    },
+    
+    "session_2": {
+      "timestamp": "2025-01-21T14:15:00Z",
+      "source": "loading_dock_02",
+      "duration_minutes": 45,
+      "total_frames": 2700,
+      "detections": {
+        "trucks": {
+          "normal_truck": 22,
+          "overloaded_truck": 5,
+          "confidence_avg": 0.96,
+          "locations": [
+            {"frame": 334, "bbox": [110, 90, 330, 230], "confidence": 0.97},
+            {"frame": 876, "bbox": [190, 110, 410, 250], "confidence": 0.95},
+            {"frame": 1567, "bbox": [80, 80, 300, 220], "confidence": 0.98}
+          ]
+        },
+        "packages": {
+          "intact_package": 67,
+          "damaged_package": 12,
+          "wet_package": 4,
+          "crushed_package": 2,
+          "confidence_avg": 0.88,
+          "locations": [
+            {"frame": 234, "bbox": [280, 140, 320, 180], "confidence": 0.90},
+            {"frame": 789, "bbox": [160, 100, 200, 140], "confidence": 0.86},
+            {"frame": 1345, "bbox": [240, 160, 280, 200], "confidence": 0.92}
+          ]
+        },
+        "seatbelt": {
+          "seatbelt_on": 25,
+          "no_seatbelt": 4,
+          "confidence_avg": 0.93,
+          "locations": [
+            {"frame": 556, "bbox": [420, 40, 470, 90], "confidence": 0.91},
+            {"frame": 1234, "bbox": [390, 50, 440, 100], "confidence": 0.95}
+          ]
+        }
+      },
+      "performance_metrics": {
+        "processing_fps": 24.7,
+        "detection_latency_ms": 48,
+        "memory_usage_mb": 2935,
+        "gpu_utilization_percent": 82
+      }
+    }
+  },
+  
+  "sample_roi_scenarios": {
+    "small_company": {
+      "company_profile": {
+        "name": "Regional Express Logistics",
+        "fleet_size": 500,
+        "location": "Midwest USA",
+        "specialization": "Regional package delivery",
+        "annual_revenue": 45000000
+      },
+      "current_challenges": {
+        "overload_violations_monthly": 60,
+        "package_damage_rate_percent": 4.2,
+        "fuel_inefficiency_cost_monthly": 18000,
+        "safety_violations_monthly": 8,
+        "insurance_claims_annual": 125000
+      },
+      "roi_calculation": {
+        "implementation_cost": 35000,
+        "monthly_operational_cost": 1800,
+        "projected_monthly_savings": 28500,
+        "payback_period_months": 14.2,
+        "three_year_roi_percent": 267.3,
+        "break_even_month": 13
+      },
+      "expected_improvements": {
+        "overload_reduction_percent": 85,
+        "damage_reduction_percent": 18,
+        "fuel_savings_percent": 6,
+        "safety_improvement_percent": 90,
+        "insurance_discount_percent": 8
+      }
+    },
+    
+    "medium_company": {
+      "company_profile": {
+        "name": "Interstate Freight Solutions",
+        "fleet_size": 1000,
+        "location": "Southwest USA",
+        "specialization": "Cross-state cargo transport",
+        "annual_revenue": 95000000
+      },
+      "current_challenges": {
+        "overload_violations_monthly": 150,
+        "package_damage_rate_percent": 5.1,
+        "fuel_inefficiency_cost_monthly": 42000,
+        "safety_violations_monthly": 18,
+        "insurance_claims_annual": 285000
+      },
+      "roi_calculation": {
+        "implementation_cost": 50000,
+        "monthly_operational_cost": 2000,
+        "projected_monthly_savings": 58200,
+        "payback_period_months": 10.8,
+        "three_year_roi_percent": 312.7,
+        "break_even_month": 10
+      },
+      "expected_improvements": {
+        "overload_reduction_percent": 90,
+        "damage_reduction_percent": 20,
+        "fuel_savings_percent": 8,
+        "safety_improvement_percent": 92,
+        "insurance_discount_percent": 10
+      }
+    },
+    
+    "large_company": {
+      "company_profile": {
+        "name": "National Cargo Networks",
+        "fleet_size": 2000,
+        "location": "East Coast USA",
+        "specialization": "National distribution network",
+        "annual_revenue": 210000000
+      },
+      "current_challenges": {
+        "overload_violations_monthly": 360,
+        "package_damage_rate_percent": 6.3,
+        "fuel_inefficiency_cost_monthly": 95000,
+        "safety_violations_monthly": 42,
+        "insurance_claims_annual": 650000
+      },
+      "roi_calculation": {
+        "implementation_cost": 75000,
+        "monthly_operational_cost": 3500,
+        "projected_monthly_savings": 124800,
+        "payback_period_months": 8.7,
+        "three_year_roi_percent": 378.5,
+        "break_even_month": 8
+      },
+      "expected_improvements": {
+        "overload_reduction_percent": 92,
+        "damage_reduction_percent": 22,
+        "fuel_savings_percent": 10,
+        "safety_improvement_percent": 94,
+        "insurance_discount_percent": 12
+      }
+    }
+  },
+  
+  "model_performance_benchmarks": {
+    "truck_detection": {
+      "model_version": "yolov8n_trucks_v1.0",
+      "training_dataset_size": 8500,
+      "validation_accuracy": {
+        "map50": 0.924,
+        "map50_95": 0.867,
+        "precision": 0.912,
+        "recall": 0.896
+      },
+      "inference_performance": {
+        "avg_inference_time_ms": 42,
+        "fps_capability": 23.8,
+        "model_size_mb": 6.2,
+        "gpu_memory_usage_mb": 1850
+      },
+      "class_performance": {
+        "normal_truck": {"precision": 0.921, "recall": 0.908, "f1": 0.914},
+        "overloaded_truck": {"precision": 0.898, "recall": 0.885, "f1": 0.891}
+      }
+    },
+    
+    "package_detection": {
+      "model_version": "yolov8n_packages_v1.0",
+      "training_dataset_size": 12000,
+      "validation_accuracy": {
+        "map50": 0.887,
+        "map50_95": 0.834,
+        "precision": 0.893,
+        "recall": 0.871
+      },
+      "inference_performance": {
+        "avg_inference_time_ms": 38,
+        "fps_capability": 26.3,
+        "model_size_mb": 5.8,
+        "gpu_memory_usage_mb": 1620
+      },
+      "class_performance": {
+        "intact_package": {"precision": 0.905, "recall": 0.892, "f1": 0.898},
+        "damaged_package": {"precision": 0.876, "recall": 0.849, "f1": 0.862},
+        "wet_package": {"precision": 0.861, "recall": 0.834, "f1": 0.847},
+        "crushed_package": {"precision": 0.854, "recall": 0.827, "f1": 0.840}
+      }
+    },
+    
+    "seatbelt_detection": {
+      "model_version": "yolov8n_seatbelt_v1.0",
+      "training_dataset_size": 6800,
+      "validation_accuracy": {
+        "map50": 0.951,
+        "map50_95": 0.912,
+        "precision": 0.947,
+        "recall": 0.931
+      },
+      "inference_performance": {
+        "avg_inference_time_ms": 35,
+        "fps_capability": 28.6,
+        "model_size_mb": 5.4,
+        "gpu_memory_usage_mb": 1480
+      },
+      "class_performance": {
+        "seatbelt_on": {"precision": 0.952, "recall": 0.938, "f1": 0.945},
+        "no_seatbelt": {"precision": 0.943, "recall": 0.925, "f1": 0.934}
+      }
+    }
+  },
+  
+  "industry_comparison": {
+    "logistics_industry_averages": {
+      "overload_violation_rate_percent": 12.5,
+      "package_damage_rate_percent": 4.8,
+      "fuel_cost_percentage_of_revenue": 18.2,
+      "safety_incident_rate_per_1000_trips": 2.3,
+      "average_fine_per_violation": 485,
+      "insurance_cost_percentage_of_revenue": 3.1
+    },
+    
+    "technology_adoption_rates": {
+      "ai_vision_systems": 23,
+      "iot_sensors": 45,
+      "fleet_management_software": 78,
+      "predictive_analytics": 31,
+      "automated_reporting": 56
+    },
+    
+    "competitive_analysis": {
+      "companies_with_similar_systems": [
+        {"name": "TechLogistics Pro", "market_share": 8.2, "roi_claimed": 285},
+        {"name": "SmartFleet Solutions", "market_share": 12.1, "roi_claimed": 310},
+        {"name": "AI Transport Systems", "market_share": 6.8, "roi_claimed": 267}
+      ],
+      "market_growth_rate_percent": 15.7,
+      "expected_adoption_rate_2025": 45
+    }
+  },
+  
+  "implementation_timeline": {
+    "phase_1_setup": {
+      "duration_weeks": 2,
+      "tasks": [
+        "Hardware procurement and setup",
+        "Software installation and configuration",
+        "Initial system testing",
+        "Staff training preparation"
+      ],
+      "cost": 15000,
+      "resources_required": ["IT specialist", "Project manager"]
+    },
+    
+    "phase_2_training": {
+      "duration_weeks": 3,
+      "tasks": [
+        "Model training with custom data",
+        "Validation and testing",
+        "Performance optimization",
+        "Integration testing"
+      ],
+      "cost": 12000,
+      "resources_required": ["ML engineer", "Data scientist", "QA tester"]
+    },
+    
+    "phase_3_deployment": {
+      "duration_weeks": 2,
+      "tasks": [
+        "Production deployment",
+        "Staff training and onboarding",
+        "Monitoring setup",
+        "Documentation and handover"
+      ],
+      "cost": 8000,
+      "resources_required": ["DevOps engineer", "Trainer", "Technical writer"]
+    },
+    
+    "phase_4_optimization": {
+      "duration_weeks": 4,
+      "tasks": [
+        "Performance monitoring",
+        "Fine-tuning and adjustments",
+        "Feedback collection",
+        "System optimization"
+      ],
+      "cost": 5000,
+      "resources_required": ["ML engineer", "Operations manager"]
+    }
+  },
+  
+  "success_metrics": {
+    "technical_kpis": {
+      "detection_accuracy_target": 0.95,
+      "false_positive_rate_max": 0.05,
+      "processing_latency_max_ms": 50,
+      "system_uptime_target_percent": 99.5
+    },
+    
+    "business_kpis": {
+      "roi_target_percent": 200,
+      "payback_period_max_months": 18,
+      "cost_reduction_target_percent": 15,
+      "efficiency_improvement_target_percent": 12
+    },
+    
+    "operational_kpis": {
+      "violation_reduction_target_percent": 80,
+      "damage_reduction_target_percent": 20,
+      "fuel_savings_target_percent": 8,
+      "safety_improvement_target_percent": 85
+    }
+  },
+  
+  "risk_assessment": {
+    "technical_risks": [
+      {
+        "risk": "Model accuracy degradation over time",
+        "probability": "Medium",
+        "impact": "High",
+        "mitigation": "Regular retraining and validation"
+      },
+      {
+        "risk": "Hardware failure or compatibility issues",
+        "probability": "Low", 
+        "impact": "Medium",
+        "mitigation": "Redundant systems and maintenance contracts"
+      }
+    ],
+    
+    "business_risks": [
+      {
+        "risk": "Slower than expected ROI realization",
+        "probability": "Medium",
+        "impact": "Medium", 
+        "mitigation": "Phased implementation and regular monitoring"
+      },
+      {
+        "risk": "Staff resistance to new technology",
+        "probability": "Medium",
+        "impact": "Low",
+        "mitigation": "Comprehensive training and change management"
+      }
+    ],
+    
+    "operational_risks": [
+      {
+        "risk": "Integration challenges with existing systems",
+        "probability": "High",
+        "impact": "Medium",
+        "mitigation": "Detailed integration planning and testing"
+      },
+      {
+        "risk": "Data privacy and security concerns",
+        "probability": "Low",
+        "impact": "High",
+        "mitigation": "Strict security protocols and compliance measures"
+      }
+    ]
+  }
+}
