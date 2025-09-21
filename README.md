@@ -141,8 +141,8 @@ MIT License - feel free to use for commercial projects!
 
 ## 🆘 Support
 
-- 📧 Email: support@logistics-ai.com
-- 💬 GitHub Issues: [Report bugs](https://github.com/your-username/logistics-optimization/issues)
+- 📧 Email: nunivijay46@gmail.com
+- 💬 GitHub Issues: [Report bugs](https://github.com/Vijay286-sket/AI-powered-Logistics-optimization-with-ROI-simulation/)
 - 📖 Documentation: [Full docs](docs/)
 
 ---
